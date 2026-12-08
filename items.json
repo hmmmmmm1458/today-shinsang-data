@@ -1,32 +1,32 @@
 {
  "version": 1,
- "generatedAt": "2026-12-08T06:08:56+09:00",
+ "generatedAt": "2026-12-08T18:12:08+09:00",
  "retentionDays": 60,
  "sources": {
   "CU": {
    "ok": true,
    "count": 124,
-   "sec": 12.9
+   "sec": 16.8
   },
   "이마트24": {
    "ok": true,
    "count": 60,
-   "sec": 7.7
+   "sec": 6.7
   },
   "세븐일레븐": {
    "ok": true,
    "count": 13,
-   "sec": 47.5
+   "sec": 40.0
   },
   "스타벅스": {
    "ok": true,
    "count": 21,
-   "sec": 44.4
+   "sec": 34.8
   }
  },
  "counts": {
   "cvs": {
-   "CU": 267,
+   "CU": 268,
    "세븐일레븐": 27,
    "이마트24": 84,
    "GS25": 5
@@ -67,6 +67,24 @@
  },
  "items": [
   {
+   "id": "cu-28935",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "삼립)26매콤김치호빵",
+   "price": 1900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/2202000174424.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28935",
+   "tags": [
+    "과자류"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-08T18:12:08+09:00",
+   "releasedAt": "2026-12-08",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
    "id": "cu-28979",
    "category": "cvs",
    "brand": "CU",
@@ -78,7 +96,7 @@
    "tags": [
     "과자류"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-07T18:09:26+09:00",
    "releasedAt": "2026-12-07",
    "releasedAtIsFirstSeen": true,
@@ -96,7 +114,7 @@
    "tags": [
     "과자류"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-07T18:09:26+09:00",
    "releasedAt": "2026-12-07",
    "releasedAtIsFirstSeen": true,
@@ -114,7 +132,7 @@
    "tags": [
     "과자류"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-07T18:09:26+09:00",
    "releasedAt": "2026-12-07",
    "releasedAtIsFirstSeen": true,
@@ -132,7 +150,943 @@
    "tags": [
     "과자류"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28974",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "팜스)미니새송이버섯200g",
+   "price": 2200,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809917000507.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28974",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28973",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "팜스)새송이버섯200g(봉)",
+   "price": 2400,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809917000491.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28973",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28972",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "405)촉촉한고구마케이크",
+   "price": 2600,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809844305447.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28972",
+   "tags": [
+    "과자류"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28971",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "스낵스)멜로팝레인보우",
+   "price": 2000,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809804992250.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28971",
+   "tags": [
+    "과자류"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28970",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "에이스)사우어밤즈24G",
+   "price": 2000,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809720823287.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28970",
+   "tags": [
+    "과자류"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28969",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "알렉스)통초코더블초코",
+   "price": 3800,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809682781670.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28969",
+   "tags": [
+    "아이스크림"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28968",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "도)핫허니닭강정",
+   "price": 5900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809655892891.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28968",
+   "tags": [
+    "간편식사"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28967",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "보람)춤추는몬스터캔디",
+   "price": 5000,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809648263134.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28967",
+   "tags": [
+    "과자류"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28966",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "든든)들기름강된장비빔밥",
+   "price": 5900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809629025799.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28966",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28965",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "서주)쿠로미싸우어젤리",
+   "price": 2500,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809592642740.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28965",
+   "tags": [
+    "과자류"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28964",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "405)우유랑고구마앙금빵",
+   "price": 2400,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809322923644.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28964",
+   "tags": [
+    "과자류"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28963",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "멜팅치즈)불고기퀘사디아",
+   "price": 4500,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809258274209.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28963",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28962",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "이가)한끼누룽지수제비",
+   "price": 4500,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809083709501.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28962",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28961",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "풀토핑)유부어묵물떡",
+   "price": 4900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809065448305.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28961",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28960",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "그릭타임)플레인그래놀라",
+   "price": 3900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8806350002297.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28960",
+   "tags": [
+    "음료"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28959",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "MDS)해장파스타",
+   "price": 4200,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8805684014235.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28959",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28958",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "한양)꽃보다오징어130g",
+   "price": 19000,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8803622102402.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28958",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28957",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "한양)꽃보다소프트130g",
+   "price": 19000,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8803622102372.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28957",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28956",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "롯데)칸쵸초코호빵1입",
+   "price": 1900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8802259037361.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28956",
+   "tags": [
+    "과자류"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28955",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "햄)핫허니통치킨버거",
+   "price": 3800,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801771305804.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28955",
+   "tags": [
+    "간편식사"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28954",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "연세)오페라맘모스",
+   "price": 3900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801753118361.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28954",
+   "tags": [
+    "과자류"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28953",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "CJ)저당도시락숯불치킨맛",
+   "price": 9900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801392206078.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28953",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28952",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "CJ)저당도시락버터커리맛",
+   "price": 9900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801392206030.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28952",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28951",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "CJ)스모킥닭다리바베큐100",
+   "price": 9900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801392191503.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28951",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28950",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "CJ)스모킥닭다리내슈빌100",
+   "price": 9900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801392191404.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28950",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28949",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "유라가)생초코딸기모찌",
+   "price": 3500,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801121289143.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28949",
+   "tags": [
+    "과자류"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28948",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "삼립)야르릉콘치즈빵",
+   "price": 2200,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801068946833.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28948",
+   "tags": [
+    "과자류"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28947",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "삼립)26매콤김치호빵3입",
+   "price": 5700,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801068918816.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28947",
+   "tags": [
+    "과자류"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28946",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "해태)오예스메도빅280g",
+   "price": 6000,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801019321078.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28946",
+   "tags": [
+    "과자류"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28945",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "푸드)참치카나페갈릭",
+   "price": 5900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800387753788.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28945",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28944",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "푸드)참치카나페고소",
+   "price": 5900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800387753771.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28944",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28943",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "햄)나쵸치즈롱버거",
+   "price": 3900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800361441953.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28943",
+   "tags": [
+    "간편식사"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28942",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "면)치킨크림커리파스타",
+   "price": 5300,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800348946259.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28942",
+   "tags": [
+    "간편식사"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28941",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "도)두툼함박마제소밥",
+   "price": 5000,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800271907679.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28941",
+   "tags": [
+    "간편식사"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28940",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "주)원형햄참치계란볶음밥",
+   "price": 2100,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800271907587.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28940",
+   "tags": [
+    "간편식사"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28939",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "샐)윈터리스샐러드",
+   "price": 4900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800247191552.png",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28939",
+   "tags": [
+    "간편식사"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28938",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "에이블)샤오커오라후르츠",
+   "price": 3500,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/6971328555364.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28938",
+   "tags": [
+    "과자류"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28937",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "에이블)샤오커오라콜라",
+   "price": 3500,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/6971328555357.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28937",
+   "tags": [
+    "과자류"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28936",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "일신)쥬시드랍츄딥퍼즈",
+   "price": 2900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/5011053028113.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28936",
+   "tags": [
+    "과자류"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28933",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "샌)스스스우유크림샌드",
+   "price": 3800,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809895791138.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28933",
+   "tags": [
+    "간편식사"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28932",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "웰팜)냉동체리딸기500g",
+   "price": 7500,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809815964161.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28932",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28931",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "하남돼지집)마무리볶음밥",
+   "price": 3900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809486866344.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28931",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28930",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "냉동)유기농블루베리500g",
+   "price": 12900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809135306771.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28930",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28929",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "주)원형떡갈비전주비빔밥",
+   "price": 2100,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801771305767.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28929",
+   "tags": [
+    "간편식사"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28928",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "도)콰트로안주플래터",
+   "price": 6500,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801771038290.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28928",
+   "tags": [
+    "간편식사"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28927",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "샐)퀴노아닭가슴살계란샐",
+   "price": 3900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801068946772.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28927",
+   "tags": [
+    "간편식사"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28926",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "동원)케바삭고추마요치킨",
+   "price": 9900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801047330295.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28926",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28925",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "동원)케바삭후라이드치킨",
+   "price": 9900,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801047330271.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28925",
+   "tags": [
+    "식품"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28924",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "김)핫허니양념치킨김밥",
+   "price": 3600,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800387754297.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28924",
+   "tags": [
+    "간편식사"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28923",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "빅삼)제주흑돼지두루치기",
+   "price": 1800,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800387754259.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28923",
+   "tags": [
+    "간편식사"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28922",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "샌)햄치즈에그클럽샌드",
+   "price": 3600,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800387754181.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28922",
+   "tags": [
+    "간편식사"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
+   "firstSeenAt": "2026-12-07T18:09:26+09:00",
+   "releasedAt": "2026-12-07",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "cu-28921",
+   "category": "cvs",
+   "brand": "CU",
+   "name": "샌)타코치폴레살사포크랩",
+   "price": 4200,
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800247191446.jpg",
+   "imageCredit": "이미지 출처: CU 공식 홈페이지",
+   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28921",
+   "tags": [
+    "간편식사"
+   ],
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-07T18:09:26+09:00",
    "releasedAt": "2026-12-07",
    "releasedAtIsFirstSeen": true,
@@ -154,943 +1108,7 @@
    "firstSeenAt": "2026-12-07T18:09:26+09:00",
    "releasedAt": "2026-12-07",
    "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28974",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "팜스)미니새송이버섯200g",
-   "price": 2200,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809917000507.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28974",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28973",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "팜스)새송이버섯200g(봉)",
-   "price": 2400,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809917000491.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28973",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28972",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "405)촉촉한고구마케이크",
-   "price": 2600,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809844305447.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28972",
-   "tags": [
-    "과자류"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28971",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "스낵스)멜로팝레인보우",
-   "price": 2000,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809804992250.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28971",
-   "tags": [
-    "과자류"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28970",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "에이스)사우어밤즈24G",
-   "price": 2000,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809720823287.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28970",
-   "tags": [
-    "과자류"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28969",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "알렉스)통초코더블초코",
-   "price": 3800,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809682781670.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28969",
-   "tags": [
-    "아이스크림"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28968",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "도)핫허니닭강정",
-   "price": 5900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809655892891.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28968",
-   "tags": [
-    "간편식사"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28967",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "보람)춤추는몬스터캔디",
-   "price": 5000,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809648263134.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28967",
-   "tags": [
-    "과자류"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28966",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "든든)들기름강된장비빔밥",
-   "price": 5900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809629025799.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28966",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28965",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "서주)쿠로미싸우어젤리",
-   "price": 2500,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809592642740.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28965",
-   "tags": [
-    "과자류"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28964",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "405)우유랑고구마앙금빵",
-   "price": 2400,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809322923644.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28964",
-   "tags": [
-    "과자류"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28963",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "멜팅치즈)불고기퀘사디아",
-   "price": 4500,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809258274209.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28963",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28962",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "이가)한끼누룽지수제비",
-   "price": 4500,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809083709501.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28962",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28961",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "풀토핑)유부어묵물떡",
-   "price": 4900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809065448305.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28961",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28960",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "그릭타임)플레인그래놀라",
-   "price": 3900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8806350002297.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28960",
-   "tags": [
-    "음료"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28959",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "MDS)해장파스타",
-   "price": 4200,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8805684014235.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28959",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28958",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "한양)꽃보다오징어130g",
-   "price": 19000,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8803622102402.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28958",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28957",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "한양)꽃보다소프트130g",
-   "price": 19000,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8803622102372.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28957",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28956",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "롯데)칸쵸초코호빵1입",
-   "price": 1900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8802259037361.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28956",
-   "tags": [
-    "과자류"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28955",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "햄)핫허니통치킨버거",
-   "price": 3800,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801771305804.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28955",
-   "tags": [
-    "간편식사"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28954",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "연세)오페라맘모스",
-   "price": 3900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801753118361.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28954",
-   "tags": [
-    "과자류"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28953",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "CJ)저당도시락숯불치킨맛",
-   "price": 9900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801392206078.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28953",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28952",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "CJ)저당도시락버터커리맛",
-   "price": 9900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801392206030.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28952",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28951",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "CJ)스모킥닭다리바베큐100",
-   "price": 9900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801392191503.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28951",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28950",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "CJ)스모킥닭다리내슈빌100",
-   "price": 9900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801392191404.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28950",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28949",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "유라가)생초코딸기모찌",
-   "price": 3500,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801121289143.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28949",
-   "tags": [
-    "과자류"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28948",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "삼립)야르릉콘치즈빵",
-   "price": 2200,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801068946833.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28948",
-   "tags": [
-    "과자류"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28947",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "삼립)26매콤김치호빵3입",
-   "price": 5700,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801068918816.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28947",
-   "tags": [
-    "과자류"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28946",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "해태)오예스메도빅280g",
-   "price": 6000,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801019321078.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28946",
-   "tags": [
-    "과자류"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28945",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "푸드)참치카나페갈릭",
-   "price": 5900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800387753788.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28945",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28944",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "푸드)참치카나페고소",
-   "price": 5900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800387753771.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28944",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28943",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "햄)나쵸치즈롱버거",
-   "price": 3900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800361441953.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28943",
-   "tags": [
-    "간편식사"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28942",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "면)치킨크림커리파스타",
-   "price": 5300,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800348946259.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28942",
-   "tags": [
-    "간편식사"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28941",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "도)두툼함박마제소밥",
-   "price": 5000,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800271907679.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28941",
-   "tags": [
-    "간편식사"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28940",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "주)원형햄참치계란볶음밥",
-   "price": 2100,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800271907587.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28940",
-   "tags": [
-    "간편식사"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28939",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "샐)윈터리스샐러드",
-   "price": 4900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800247191552.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28939",
-   "tags": [
-    "간편식사"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28938",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "에이블)샤오커오라후르츠",
-   "price": 3500,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/6971328555364.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28938",
-   "tags": [
-    "과자류"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28937",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "에이블)샤오커오라콜라",
-   "price": 3500,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/6971328555357.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28937",
-   "tags": [
-    "과자류"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28936",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "일신)쥬시드랍츄딥퍼즈",
-   "price": 2900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/5011053028113.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28936",
-   "tags": [
-    "과자류"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28933",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "샌)스스스우유크림샌드",
-   "price": 3800,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809895791138.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28933",
-   "tags": [
-    "간편식사"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28932",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "웰팜)냉동체리딸기500g",
-   "price": 7500,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809815964161.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28932",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28931",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "하남돼지집)마무리볶음밥",
-   "price": 3900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809486866344.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28931",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28930",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "냉동)유기농블루베리500g",
-   "price": 12900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8809135306771.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28930",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28929",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "주)원형떡갈비전주비빔밥",
-   "price": 2100,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801771305767.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28929",
-   "tags": [
-    "간편식사"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28928",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "도)콰트로안주플래터",
-   "price": 6500,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801771038290.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28928",
-   "tags": [
-    "간편식사"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28927",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "샐)퀴노아닭가슴살계란샐",
-   "price": 3900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801068946772.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28927",
-   "tags": [
-    "간편식사"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28926",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "동원)케바삭고추마요치킨",
-   "price": 9900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801047330295.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28926",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28925",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "동원)케바삭후라이드치킨",
-   "price": 9900,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8801047330271.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28925",
-   "tags": [
-    "식품"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28924",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "김)핫허니양념치킨김밥1",
-   "price": 3600,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800387754297.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28924",
-   "tags": [
-    "간편식사"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28923",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "빅삼)제주흑돼지두루치기2",
-   "price": 1800,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800387754259.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28923",
-   "tags": [
-    "간편식사"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28922",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "샌)햄치즈에그클럽샌드1",
-   "price": 3600,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800387754181.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28922",
-   "tags": [
-    "간편식사"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "cu-28921",
-   "category": "cvs",
-   "brand": "CU",
-   "name": "샌)타코치폴레살사포크랩2",
-   "price": 4200,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8800247191446.jpg",
-   "imageCredit": "이미지 출처: CU 공식 홈페이지",
-   "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28921",
-   "tags": [
-    "간편식사"
-   ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
-   "firstSeenAt": "2026-12-07T18:09:26+09:00",
-   "releasedAt": "2026-12-07",
-   "releasedAtIsFirstSeen": true,
-   "active": true
+   "active": false
   },
   {
    "id": "cu-28918",
@@ -1104,7 +1122,7 @@
    "tags": [
     "생활용품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1120,7 +1138,7 @@
    "tags": [
     "1+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1138,7 +1156,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1156,7 +1174,7 @@
    "tags": [
     "간편식사"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1172,7 +1190,7 @@
    "tags": [
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1190,7 +1208,7 @@
    "tags": [
     "차별화상품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1202,13 +1220,13 @@
    "brand": "CU",
    "name": "그릭타임)딸기그릭크래커",
    "price": 5200,
-   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8806350002303.jpg",
+   "imageUrl": "https://tqklhszfkvzk6518638.edge.naverncp.com/product/8806350002303.png",
    "imageCredit": "이미지 출처: CU 공식 홈페이지",
    "sourceUrl": "https://cu.bgfretail.com/product/view.do?category=product&gdIdx=28897",
    "tags": [
     "음료"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1224,7 +1242,7 @@
    "tags": [
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1242,7 +1260,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1260,7 +1278,7 @@
    "tags": [
     "음료"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1276,7 +1294,7 @@
    "tags": [
     "1+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1294,7 +1312,7 @@
    "tags": [
     "차별화상품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1312,7 +1330,7 @@
    "tags": [
     "음료"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1328,7 +1346,7 @@
    "tags": [
     "1+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1346,7 +1364,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1364,7 +1382,7 @@
    "tags": [
     "간편식사"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1380,7 +1398,7 @@
    "tags": [
     "할인"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1398,7 +1416,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1416,7 +1434,7 @@
    "tags": [
     "음료"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1432,7 +1450,7 @@
    "tags": [
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1450,7 +1468,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1468,7 +1486,7 @@
    "tags": [
     "간편식사"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1484,7 +1502,7 @@
    "tags": [
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1502,7 +1520,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1520,7 +1538,7 @@
    "tags": [
     "간편식사"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1536,7 +1554,7 @@
    "tags": [
     "1+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1554,7 +1572,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1572,7 +1590,7 @@
    "tags": [
     "간편식사"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1588,7 +1606,7 @@
    "tags": [
     "할인"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1606,7 +1624,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1624,7 +1642,7 @@
    "tags": [
     "생활용품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1640,7 +1658,7 @@
    "tags": [
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1658,7 +1676,7 @@
    "tags": [
     "차별화상품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1676,7 +1694,7 @@
    "tags": [
     "생활용품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1692,7 +1710,7 @@
    "tags": [
     "할인"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1710,7 +1728,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1729,7 +1747,7 @@
     "아이스크림",
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1745,7 +1763,7 @@
    "tags": [
     "1+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1763,7 +1781,7 @@
    "tags": [
     "차별화상품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1782,7 +1800,7 @@
     "아이스크림",
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1800,7 +1818,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1818,7 +1836,7 @@
    "tags": [
     "생활용품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1836,7 +1854,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1855,7 +1873,7 @@
     "음료",
     "1+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1873,7 +1891,7 @@
    "tags": [
     "차별화상품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1892,7 +1910,7 @@
     "음료",
     "1+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1910,7 +1928,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1928,7 +1946,7 @@
    "tags": [
     "음료"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1946,7 +1964,7 @@
    "tags": [
     "차별화상품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1964,7 +1982,7 @@
    "tags": [
     "생활용품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -1982,7 +2000,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2000,7 +2018,7 @@
    "tags": [
     "생활용품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2018,7 +2036,7 @@
    "tags": [
     "차별화상품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2036,7 +2054,7 @@
    "tags": [
     "생활용품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2054,7 +2072,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2072,7 +2090,7 @@
    "tags": [
     "생활용품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2090,7 +2108,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2108,7 +2126,7 @@
    "tags": [
     "생활용품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2126,7 +2144,7 @@
    "tags": [
     "차별화상품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2144,7 +2162,7 @@
    "tags": [
     "생활용품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2162,7 +2180,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2180,7 +2198,7 @@
    "tags": [
     "생활용품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2198,7 +2216,7 @@
    "tags": [
     "차별화상품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2217,7 +2235,7 @@
     "아이스크림",
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2235,7 +2253,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2254,7 +2272,7 @@
     "음료",
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2272,7 +2290,7 @@
    "tags": [
     "차별화상품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2291,7 +2309,7 @@
     "음료",
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2309,7 +2327,7 @@
    "tags": [
     "차별화상품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2327,7 +2345,7 @@
    "tags": [
     "음료"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2345,7 +2363,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2363,7 +2381,7 @@
    "tags": [
     "생활용품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2381,7 +2399,7 @@
    "tags": [
     "차별화상품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2417,7 +2435,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2453,7 +2471,7 @@
    "tags": [
     "차별화상품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -2489,7 +2507,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "releasedAt": "2026-12-04",
    "releasedAtIsFirstSeen": true,
@@ -3451,7 +3469,7 @@
    "imageUrl": "https://www.bgfretail.com/assets/upload/image/editor/202611020820461481511799.jpg",
    "imageCredit": "이미지 출처: CU 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -3475,7 +3493,7 @@
    "imageUrl": "https://hmmmmmm1458.github.io/today-shinsang-data/data-images/doredore-mochi-seongsu.jpg",
    "imageCredit": "이미지 출처: 도레도레 공식 인스타그램",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "active": true
   },
@@ -3499,7 +3517,7 @@
    "imageUrl": "https://hmmmmmm1458.github.io/today-shinsang-data/data-images/ongredients-ddalgi-house.jpg",
    "imageCredit": "이미지 출처: 온그리디언츠 공식 인스타그램",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "active": true
   },
@@ -3520,7 +3538,7 @@
    "summaryByAI": true,
    "fromDigest": "pickle-2026-11-12",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -3536,7 +3554,7 @@
    "tags": [
     "생활용품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -3558,7 +3576,7 @@
    "summaryByAI": true,
    "fromDigest": "pickle-2026-11-12",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -3583,7 +3601,7 @@
    "imageUrl": "https://static.wixstatic.com/media/dcc5e1_22a619400dbc4d4aaa828b5ce1bb13a5~mv2.png",
    "imageCredit": "이미지 출처: KC F&B 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -3608,7 +3626,7 @@
    "summaryByAI": true,
    "fromDigest": "pickle-2026-11-12",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -3667,7 +3685,7 @@
    "imageUrl": "https://pbs.twimg.com/media/HW5ynnPbEAATExq.jpg?name=large",
    "imageCredit": "이미지 출처: 대원미디어 팝업 공식 X",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "active": true
   },
@@ -3691,7 +3709,7 @@
    "imageUrl": "https://cdn.popcondplay.com/ip_news/20261109085633_6af10c31ca156.jpg",
    "imageCredit": "이미지 출처: 팝콘D플레이 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -3708,7 +3726,7 @@
     "생활용품",
     "1+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -3760,7 +3778,7 @@
    "tags": [
     "생활용품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -3814,7 +3832,7 @@
    "tags": [
     "음료"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -3866,7 +3884,7 @@
    "tags": [
     "음료"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -3919,7 +3937,7 @@
     "음료",
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -3972,7 +3990,7 @@
     "아이스크림",
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4025,7 +4043,7 @@
     "생활용품",
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4077,7 +4095,7 @@
    "tags": [
     "생활용품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4130,7 +4148,7 @@
     "생활용품",
     "1+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4183,7 +4201,7 @@
     "생활용품",
     "1+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4235,7 +4253,7 @@
    "tags": [
     "생활용품"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4288,7 +4306,7 @@
     "아이스크림",
     "1+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4341,7 +4359,7 @@
     "아이스크림",
     "1+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4377,7 +4395,7 @@
    "tags": [
     "음료"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4414,7 +4432,7 @@
     "음료",
     "1+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4450,7 +4468,7 @@
    "tags": [
     "음료"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4487,7 +4505,7 @@
     "음료",
     "1+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4524,7 +4542,7 @@
     "음료",
     "1+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4561,7 +4579,7 @@
     "음료",
     "1+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4598,7 +4616,7 @@
     "아이스크림",
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4635,7 +4653,7 @@
     "아이스크림",
     "1+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4672,7 +4690,7 @@
     "아이스크림",
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4709,7 +4727,7 @@
     "아이스크림",
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4745,7 +4763,7 @@
    "tags": [
     "즉석조리"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4782,7 +4800,7 @@
     "아이스크림",
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4819,7 +4837,7 @@
     "아이스크림",
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4855,7 +4873,7 @@
    "tags": [
     "아이스크림"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4891,7 +4909,7 @@
    "tags": [
     "아이스크림"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4927,7 +4945,7 @@
    "tags": [
     "아이스크림"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4963,7 +4981,7 @@
    "tags": [
     "아이스크림"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5000,7 +5018,7 @@
     "아이스크림",
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5036,7 +5054,7 @@
    "tags": [
     "즉석조리"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5054,7 +5072,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5072,7 +5090,7 @@
    "tags": [
     "즉석조리"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5090,7 +5108,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5108,7 +5126,7 @@
    "tags": [
     "아이스크림"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5126,7 +5144,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5145,7 +5163,7 @@
     "아이스크림",
     "2+1"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5163,7 +5181,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5181,7 +5199,7 @@
    "tags": [
     "즉석조리"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5199,7 +5217,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5236,7 +5254,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5273,7 +5291,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5309,7 +5327,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5345,7 +5363,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5381,7 +5399,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5417,7 +5435,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5453,7 +5471,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5489,7 +5507,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5525,7 +5543,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5561,7 +5579,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5597,7 +5615,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5633,7 +5651,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5669,7 +5687,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -5705,7 +5723,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -7049,7 +7067,7 @@
    "sourceUrl": "https://www.etnews.com/20261110000071",
    "summaryByAI": true,
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7074,7 +7092,7 @@
    "imageUrl": "https://www.tlj.co.kr/data/product/2026-11-10_event(1).jpg",
    "imageCredit": "이미지 출처: 뚜레쥬르 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -7098,7 +7116,7 @@
    "imageUrl": "https://www.baskinrobbins.co.kr/upload/ckeditor/6b5aaf21b736d4ebc386e5708d9929b7.jpg",
    "imageCredit": "이미지 출처: 배스킨라빈스 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "active": true
   },
@@ -7123,7 +7141,7 @@
    "imageUrl": "https://d2afncas1tel3t.cloudfront.net/wp-content/uploads/2026/11/%EB%B2%A0%EB%A6%AC%EB%B0%A4-%EB%94%A5%EC%B4%88%EC%BD%94-%EC%A0%9C%ED%92%88.png",
    "imageCredit": "이미지 출처: 파리바게뜨 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -7144,7 +7162,7 @@
    "imageUrl": "https://www.puradakchicken.com/upload/menu/%5B400_X_400%5D_%ED%99%8D%EA%B3%A0%EC%B6%94%EB%A7%88%EC%9A%94_%EC%BF%BC%ED%84%B0%EB%A0%88%EA%B7%B8.png",
    "imageCredit": "이미지 출처: 푸라닭 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -7168,7 +7186,7 @@
    "imageUrl": "https://www.kfckorea.com/nas/event/2026/11/04/SRTzLnqmgoHg.jpg",
    "imageCredit": "이미지 출처: KFC 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7190,7 +7208,7 @@
    "imageUrl": "https://mmthcoffee.com/files/menu/c15d6bc04026da49a42119133deece39.png",
    "imageCredit": "이미지 출처: 매머드커피 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "active": true
   },
@@ -7211,7 +7229,7 @@
    "summaryByAI": true,
    "fromDigest": "pickle-2026-11-12",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -7236,7 +7254,7 @@
    "summaryByAI": true,
    "fromDigest": "pickle-2026-11-12",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -7256,7 +7274,7 @@
    "summaryByAI": true,
    "fromDigest": "pickle-2026-11-12",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -7278,7 +7296,7 @@
    "sourceUrl": "https://www.mt.co.kr/living/2026/11/10/2026111013393536758",
    "summaryByAI": true,
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7299,7 +7317,7 @@
    "imageUrl": "https://spge-brg.s3.ap-northeast-2.amazonaws.com/homepage/menu/749/20261110092120_78127513-eecb-4dc3-80d0-4edef648d973.png",
    "imageCredit": "이미지 출처: 또봉이통닭 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "active": true
   },
@@ -7321,7 +7339,7 @@
    "imageUrl": "https://hpsimg.gsretail.com/medias/sys_master/images/images/hc3/h69/9164143296542.jpg",
    "imageCredit": "이미지 출처: GS25 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7341,7 +7359,7 @@
    "imageUrl": "https://home-img.bhc.co.kr/bhc/product/20261021_132257_d08db35a.png",
    "imageCredit": "이미지 출처: bhc 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "active": true
   },
@@ -7364,7 +7382,7 @@
    "imageUrl": "https://www.baskinrobbins.co.kr/upload/product/main/36829cfd7fc6112c94d9a92ea2ed4543.png",
    "imageCredit": "이미지 출처: 배스킨라빈스 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "active": true
   },
@@ -7387,7 +7405,7 @@
    "imageUrl": "https://paikdabang.com/wp-content/uploads/2026/11/%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98-%EB%94%A5%ED%81%AC%EB%A6%BC%EB%9D%BC%EB%96%BC-HOT-450x588.png",
    "imageCredit": "이미지 출처: 빽다방 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -7406,7 +7424,7 @@
    "sourceUrl": "https://www.fnnews.com/news/202611051444018044",
    "summaryByAI": true,
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7429,7 +7447,7 @@
    "imageUrl": "https://hpsimg.gsretail.com/medias/sys_master/images/images/h09/he7/9162313367582.jpg",
    "imageCredit": "이미지 출처: GS25 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -7452,7 +7470,7 @@
    "imageUrl": "https://mob-prd.burgerking.co.kr/images/menu/web/main/2026/10/29/b0cfe423-69ab-4463-8e19-b85d7b27ed5f.png",
    "imageCredit": "이미지 출처: 버거킹 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7475,7 +7493,7 @@
    "imageUrl": "https://d2afncas1tel3t.cloudfront.net/wp-content/uploads/2026/10/%EB%A1%B1%EB%A1%B1%EC%B4%88%EC%BD%94%EC%AB%80%EB%93%9D%EC%B8%84%EB%9F%AC%EC%8A%A41.png",
    "imageCredit": "이미지 출처: 파리바게뜨 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -7495,7 +7513,7 @@
    "imageUrl": "https://www.dunkindonuts.co.kr/storage/product/mainimgfile/oDrEu6rgYoG2OkaR43V4VFmJ59i4qnA3huoc9v97.png",
    "imageCredit": "이미지 출처: 던킨 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "active": true
   },
@@ -7516,7 +7534,7 @@
    "imageUrl": "https://www.smdnewsroom.co.kr/wp-content/uploads/2026/11/%EC%9D%B4%EB%AF%B8%EC%A7%80-1-%ED%8C%8C%EB%A6%AC%EB%B0%94%EA%B2%8C%EB%9C%A8-%EC%A3%BC%EB%AC%B8-%EC%A6%89%EC%8B%9C-%EC%98%A4%EB%B8%90%EC%97%90-%EA%B5%BD%EB%8A%94-%E2%80%98%ED%8C%8C%EB%B0%94-%EA%B7%B8%EB%A6%B4%E2%80%99-%EB%A1%A0%EC%B9%AD.jpg",
    "imageCredit": "이미지 출처: SPC 공식 뉴스룸",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "active": true
   },
@@ -7538,7 +7556,7 @@
    "imageUrl": "https://www.pascucci.co.kr/upload/product/1028_X-MAS-%EB%A9%94%EB%A6%AC-%EA%B3%A8%EB%93%A0-%EB%B1%85%EC%87%BC_V1_164038.png",
    "imageCredit": "이미지 출처: 파스쿠찌 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "active": true
   },
@@ -7561,7 +7579,7 @@
    "imageUrl": "https://www.baskinrobbins.co.kr/upload/product/main/809dc44b38892cc9ea8c07202f3045f9.png",
    "imageCredit": "이미지 출처: 배스킨라빈스 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "active": true
   },
@@ -7582,7 +7600,7 @@
    "imageUrl": "https://www.mcdonalds.co.kr/upload/2026/10/Corp_PC_VIEW_772x530_%EA%B2%8C%EC%82%B4%ED%81%AC%EB%A6%BC%ED%81%AC%EB%A1%9C%EC%BC%93%EB%A8%B8%ED%95%80_EVB.png",
    "imageCredit": "이미지 출처: 맥도날드 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-12-04T18:10:12+09:00",
    "active": true
   },
@@ -7604,7 +7622,7 @@
    "imageUrl": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261021185621_1792576581002_NyaJL6AVnt.png",
    "imageCredit": "이미지 출처: 메가MGC커피 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -7625,7 +7643,7 @@
    "imageUrl": "https://home-img.bhc.co.kr/bhc/product/20261021_132850_b9890d9b.png",
    "imageCredit": "이미지 출처: bhc 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -7646,7 +7664,7 @@
    "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_Honey%20Wing%20Combo.png",
    "imageCredit": "이미지 출처: 교촌치킨 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -7669,7 +7687,7 @@
    "imageUrl": "https://www.mcdonalds.co.kr/upload/2026/10/Corp_PC_VIEW_772x530_%EB%B9%85%EC%95%84%EC%B9%98_EVM.png",
    "imageCredit": "이미지 출처: 맥도날드 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -7691,7 +7709,7 @@
    "imageUrl": "https://composecoffee.com/files/attach/images/272857/164/344/fcfc469ce1ba6e7450ab3e7dae4d2e3e.jpg",
    "imageCredit": "이미지 출처: 컴포즈커피 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -7716,7 +7734,7 @@
    "sourceUrl": "https://www.khgames.co.kr/news/articleView.html?idxno=309400",
    "summaryByAI": true,
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7736,7 +7754,7 @@
    "summaryByAI": true,
    "fromDigest": "pickle-2026-11-12",
    "manual": true,
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -7752,7 +7770,7 @@
    "tags": [
     "요거트"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7769,7 +7787,7 @@
     "초콜릿",
     "247kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7786,7 +7804,7 @@
     "초콜릿",
     "1240kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7803,7 +7821,7 @@
     "쿠키",
     "474kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7820,7 +7838,7 @@
     "쿠키",
     "1440kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7837,7 +7855,7 @@
     "마카롱",
     "730kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7854,7 +7872,7 @@
     "쿠키",
     "194kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7871,7 +7889,7 @@
     "아이스 티",
     "145kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7888,7 +7906,7 @@
     "티 라떼",
     "310kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7905,7 +7923,7 @@
     "티 라떼",
     "235kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7922,7 +7940,7 @@
     "베이글",
     "293kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7939,7 +7957,7 @@
     "조각케이크",
     "495kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7956,7 +7974,7 @@
     "샌드위치",
     "425kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7973,7 +7991,7 @@
     "마카롱",
     "180kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -7990,7 +8008,7 @@
     "홀케이크",
     "339kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -8007,7 +8025,7 @@
     "홀케이크",
     "337kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -8024,7 +8042,7 @@
     "기타",
     "300kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -8041,7 +8059,7 @@
     "기타",
     "425kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -8058,7 +8076,7 @@
     "조각케이크",
     "614kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -8075,7 +8093,7 @@
     "미니홀케이크",
     "810kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -8092,7 +8110,7 @@
     "미니홀케이크",
     "1400kcal"
    ],
-   "fetchedAt": "2026-12-08T06:08:56+09:00",
+   "fetchedAt": "2026-12-08T18:12:08+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   }
