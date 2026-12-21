@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-21T18:07:58+09:00",
+ "generatedAt": "2026-12-22T06:14:15+09:00",
  "retentionDays": 60,
  "sources": {
   "CU": {
@@ -10,23 +10,23 @@
   "이마트24": {
    "ok": true,
    "count": 60,
-   "sec": 5.4
+   "sec": 6.9
   },
   "세븐일레븐": {
    "ok": true,
    "count": 13,
-   "sec": 40.8
+   "sec": 60.3
   },
   "스타벅스": {
    "ok": true,
    "count": 14,
-   "sec": 33.5
+   "sec": 33.2
   }
  },
  "counts": {
   "cvs": {
+   "이마트24": 93,
    "세븐일레븐": 27,
-   "이마트24": 91,
    "CU": 125,
    "GS25": 5
   },
@@ -65,6 +65,42 @@
  },
  "items": [
   {
+   "id": "e24-8800323763604",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "숯불향잡채제육정찬",
+   "price": 5500,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800323763604.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EC%88%AF%EB%B6%88%ED%96%A5%EC%9E%A1%EC%B1%84%EC%A0%9C%EC%9C%A1%EC%A0%95%EC%B0%AC",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-22T06:14:15+09:00",
+   "releasedAt": "2026-12-22",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8809565383076",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "더빅콰트로치즈버거",
+   "price": 3600,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809565383076.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%8D%94%EB%B9%85%EC%BD%B0%ED%8A%B8%EB%A1%9C%EC%B9%98%EC%A6%88%EB%B2%84%EA%B1%B0",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-22T06:14:15+09:00",
+   "releasedAt": "2026-12-22",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
    "id": "7e-136343",
    "category": "cvs",
    "brand": "세븐일레븐",
@@ -74,667 +110,7 @@
    "tags": [
     "1+1"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8800247190425",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "강낭콩오리온샐러드",
-   "price": 5200,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800247190425.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EA%B0%95%EB%82%AD%EC%BD%A9%EC%98%A4%EB%A6%AC%EC%98%A8%EC%83%90%EB%9F%AC%EB%93%9C",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "7e-135835",
-   "category": "cvs",
-   "brand": "세븐일레븐",
-   "name": "대림)로얄크랩디핑100g",
-   "price": 5500,
-   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
-   "tags": [
-    "2+1"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8800323763468",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "올바른정성담은엄마반찬김",
-   "price": 3400,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800323763468.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EC%98%AC%EB%B0%94%EB%A5%B8%EC%A0%95%EC%84%B1%EB%8B%B4%EC%9D%80%EC%97%84%EB%A7%88%EB%B0%98%EC%B0%AC%EA%B9%80",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "7e-135029",
-   "category": "cvs",
-   "brand": "세븐일레븐",
-   "name": "글로브)ORIGO화이트초코스틱40g",
-   "price": 1900,
-   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
-   "tags": [
-    "2+1"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8800348948260",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "박은영_칠리새우에그샌드위치",
-   "price": 4200,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800348948260.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%B0%95%EC%9D%80%EC%98%81_%EC%B9%A0%EB%A6%AC%EC%83%88%EC%9A%B0%EC%97%90%EA%B7%B8%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "7e-134544",
-   "category": "cvs",
-   "brand": "세븐일레븐",
-   "name": "널담)고단백저당포카치아(올리브",
-   "price": 2300,
-   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
-   "tags": [
-    "1+1"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8800398701389",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "콘감자햄치즈고로케샌드버거",
-   "price": 3600,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800398701389.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EC%BD%98%EA%B0%90%EC%9E%90%ED%96%84%EC%B9%98%EC%A6%88%EA%B3%A0%EB%A1%9C%EC%BC%80%EC%83%8C%EB%93%9C%EB%B2%84%EA%B1%B0",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "7e-133868",
-   "category": "cvs",
-   "brand": "세븐일레븐",
-   "name": "칠성)칠성사이다제로라임500ml",
-   "price": 2500,
-   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
-   "tags": [
-    "1+1"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8809565383052",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "더빅그릴드치즈버거",
-   "price": 3200,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809565383052.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%8D%94%EB%B9%85%EA%B7%B8%EB%A6%B4%EB%93%9C%EC%B9%98%EC%A6%88%EB%B2%84%EA%B1%B0",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "7e-133716",
-   "category": "cvs",
-   "brand": "세븐일레븐",
-   "name": "대상)순창(현미)찰고추장500g",
-   "price": 6900,
-   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
-   "tags": [
-    "할인"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8809877690947",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "골뱅이비빔면",
-   "price": 5300,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809877690947.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EA%B3%A8%EB%B1%85%EC%9D%B4%EB%B9%84%EB%B9%94%EB%A9%B4",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "7e-129655",
-   "category": "cvs",
-   "brand": "세븐일레븐",
-   "name": "빙그레)말차붕어싸만코150ml",
-   "price": 2500,
-   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
-   "tags": [
-    "2+1"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8809909951275",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "올바른오색기본김밥",
-   "price": 3400,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809909951275.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EC%98%AC%EB%B0%94%EB%A5%B8%EC%98%A4%EC%83%89%EA%B8%B0%EB%B3%B8%EA%B9%80%EB%B0%A5",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "7e-123326",
-   "category": "cvs",
-   "brand": "세븐일레븐",
-   "name": "롯데)말랑카우딸기79g",
-   "price": 3000,
-   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
-   "tags": [
-    "2+1"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8800247190432",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "렌틸콩치킨온샐러드",
-   "price": 5200,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800247190432.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%A0%8C%ED%8B%B8%EC%BD%A9%EC%B9%98%ED%82%A8%EC%98%A8%EC%83%90%EB%9F%AC%EB%93%9C",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "7e-122665",
-   "category": "cvs",
-   "brand": "세븐일레븐",
-   "name": "티젠)콤부차망고구아바10T",
-   "price": 8000,
-   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
-   "tags": [
-    "1+1"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8800323763567",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "박은영_여신고추잡채김밥",
-   "price": 3700,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800323763567.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%B0%95%EC%9D%80%EC%98%81_%EC%97%AC%EC%8B%A0%EA%B3%A0%EC%B6%94%EC%9E%A1%EC%B1%84%EA%B9%80%EB%B0%A5",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "7e-108834",
-   "category": "cvs",
-   "brand": "세븐일레븐",
-   "name": "대상)청정원생강매실맛술410ml",
-   "price": 2300,
-   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
-   "tags": [
-    "할인"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8800348946662",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "박은영_여신로제마라샹궈",
-   "price": 6900,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800348946662.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%B0%95%EC%9D%80%EC%98%81_%EC%97%AC%EC%8B%A0%EB%A1%9C%EC%A0%9C%EB%A7%88%EB%9D%BC%EC%83%B9%EA%B6%88",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "7e-106859",
-   "category": "cvs",
-   "brand": "세븐일레븐",
-   "name": "덴마크)하이요구르트280ml",
-   "price": 1700,
-   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
-   "tags": [
-    "2+1"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8800348946433",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "딸기)화이트브레드딸기크림빵90g(냉장)",
-   "price": 2600,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800348946433.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/pl?search=%EB%94%B8%EA%B8%B0%29%ED%99%94%EC%9D%B4%ED%8A%B8%EB%B8%8C%EB%A0%88%EB%93%9C%EB%94%B8%EA%B8%B0%ED%81%AC%EB%A6%BC%EB%B9%B590g%28%EB%83%89%EC%9E%A5%29",
-   "tags": [
-    "차별화상품"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "7e-105991",
-   "category": "cvs",
-   "brand": "세븐일레븐",
-   "name": "오비)버드와이저제로330ml캔",
-   "price": 2000,
-   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
-   "tags": [
-    "할인"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8800398701242",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "더블그릴드치즈버거",
-   "price": 4500,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800398701242.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%8D%94%EB%B8%94%EA%B7%B8%EB%A6%B4%EB%93%9C%EC%B9%98%EC%A6%88%EB%B2%84%EA%B1%B0",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "7e-104686",
-   "category": "cvs",
-   "brand": "세븐일레븐",
-   "name": "삼경)로아커카카오45g",
-   "price": 2400,
-   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
-   "tags": [
-    "1+1"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8801068946703",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "더블불고기데리치즈버거",
-   "price": 3400,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801068946703.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%8D%94%EB%B8%94%EB%B6%88%EA%B3%A0%EA%B8%B0%EB%8D%B0%EB%A6%AC%EC%B9%98%EC%A6%88%EB%B2%84%EA%B1%B0",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8809565383069",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "더빅그릴드햄버거",
-   "price": 3000,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809565383069.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%8D%94%EB%B9%85%EA%B7%B8%EB%A6%B4%EB%93%9C%ED%96%84%EB%B2%84%EA%B1%B0",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8800323763529",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "피자돈까스정찬",
-   "price": 5900,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800323763529.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%ED%94%BC%EC%9E%90%EB%8F%88%EA%B9%8C%EC%8A%A4%EC%A0%95%EC%B0%AC",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8801223015626",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "옐로우)스파클링제로슈거레몬캔350ml",
-   "price": 1000,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801223015626.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/pl?search=%EC%98%90%EB%A1%9C%EC%9A%B0%29%EC%8A%A4%ED%8C%8C%ED%81%B4%EB%A7%81%EC%A0%9C%EB%A1%9C%EC%8A%88%EA%B1%B0%EB%A0%88%EB%AA%AC%EC%BA%94350ml",
-   "tags": [
-    "차별화상품"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8800323763543",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "유물사유_금빛묵은지참치마요김밥",
-   "price": 3000,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800323763543.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EC%9C%A0%EB%AC%BC%EC%82%AC%EC%9C%A0_%EA%B8%88%EB%B9%9B%EB%AC%B5%EC%9D%80%EC%A7%80%EC%B0%B8%EC%B9%98%EB%A7%88%EC%9A%94%EA%B9%80%EB%B0%A5",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8801223015633",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "옐로우)스파클링제로슈거자몽캔350ml",
-   "price": 1000,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801223015633.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/pl?search=%EC%98%90%EB%A1%9C%EC%9A%B0%29%EC%8A%A4%ED%8C%8C%ED%81%B4%EB%A7%81%EC%A0%9C%EB%A1%9C%EC%8A%88%EA%B1%B0%EC%9E%90%EB%AA%BD%EC%BA%94350ml",
-   "tags": [
-    "차별화상품"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8800398701228",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "치즈&직화고기품은밥",
-   "price": 2200,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800398701228.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EC%B9%98%EC%A6%88%26%EC%A7%81%ED%99%94%EA%B3%A0%EA%B8%B0%ED%92%88%EC%9D%80%EB%B0%A5",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8809007854287",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "옐로우)IQF닭가슴살500g(냉동)",
-   "price": 5900,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809007854287.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/pl?search=%EC%98%90%EB%A1%9C%EC%9A%B0%29IQF%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4500g%28%EB%83%89%EB%8F%99%29",
-   "tags": [
-    "차별화상품"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8800398701303",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "럭키_커리치킨버거",
-   "price": 4200,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800398701303.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%9F%AD%ED%82%A4_%EC%BB%A4%EB%A6%AC%EC%B9%98%ED%82%A8%EB%B2%84%EA%B1%B0",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8809007854294",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "옐로우)IQF닭안심500g(냉동)",
-   "price": 5900,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809007854294.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/pl?search=%EC%98%90%EB%A1%9C%EC%9A%B0%29IQF%EB%8B%AD%EC%95%88%EC%8B%AC500g%28%EB%83%89%EB%8F%99%29",
-   "tags": [
-    "차별화상품"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8801068946222",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "3단햄치즈딸기샌드위치",
-   "price": 3400,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801068946222.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=3%EB%8B%A8%ED%96%84%EC%B9%98%EC%A6%88%EB%94%B8%EA%B8%B0%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8809494072430",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "딸기)딸기크림카스테라135g(냉장)",
-   "price": 3500,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809494072430.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/pl?search=%EB%94%B8%EA%B8%B0%29%EB%94%B8%EA%B8%B0%ED%81%AC%EB%A6%BC%EC%B9%B4%EC%8A%A4%ED%85%8C%EB%9D%BC135g%28%EB%83%89%EC%9E%A5%29",
-   "tags": [
-    "차별화상품"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8809330024692",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "럭키)버터치킨커리덮밥",
-   "price": 5900,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809330024692.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%9F%AD%ED%82%A4%29%EB%B2%84%ED%84%B0%EC%B9%98%ED%82%A8%EC%BB%A4%EB%A6%AC%EB%8D%AE%EB%B0%A5",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
-   "firstSeenAt": "2026-12-17T06:14:59+09:00",
-   "releasedAt": "2026-12-17",
-   "releasedAtIsFirstSeen": true,
-   "active": true
-  },
-  {
-   "id": "e24-8809565383083",
-   "category": "cvs",
-   "brand": "이마트24",
-   "name": "오리지널새우버거",
-   "price": 3200,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809565383083.JPG",
-   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90%EC%83%88%EC%9A%B0%EB%B2%84%EA%B1%B0",
-   "tags": [
-    "Fresh Food"
-   ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "releasedAt": "2026-12-17",
    "releasedAtIsFirstSeen": true,
@@ -756,6 +132,666 @@
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "releasedAt": "2026-12-17",
    "releasedAtIsFirstSeen": true,
+   "active": false
+  },
+  {
+   "id": "7e-135835",
+   "category": "cvs",
+   "brand": "세븐일레븐",
+   "name": "대림)로얄크랩디핑100g",
+   "price": 5500,
+   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
+   "tags": [
+    "2+1"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8800247190425",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "강낭콩오리온샐러드",
+   "price": 5200,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800247190425.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EA%B0%95%EB%82%AD%EC%BD%A9%EC%98%A4%EB%A6%AC%EC%98%A8%EC%83%90%EB%9F%AC%EB%93%9C",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "7e-135029",
+   "category": "cvs",
+   "brand": "세븐일레븐",
+   "name": "글로브)ORIGO화이트초코스틱40g",
+   "price": 1900,
+   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
+   "tags": [
+    "2+1"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8800323763468",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "올바른정성담은엄마반찬김",
+   "price": 3400,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800323763468.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EC%98%AC%EB%B0%94%EB%A5%B8%EC%A0%95%EC%84%B1%EB%8B%B4%EC%9D%80%EC%97%84%EB%A7%88%EB%B0%98%EC%B0%AC%EA%B9%80",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "7e-134544",
+   "category": "cvs",
+   "brand": "세븐일레븐",
+   "name": "널담)고단백저당포카치아(올리브",
+   "price": 2300,
+   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
+   "tags": [
+    "1+1"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8800348948260",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "박은영_칠리새우에그샌드위치",
+   "price": 4200,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800348948260.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%B0%95%EC%9D%80%EC%98%81_%EC%B9%A0%EB%A6%AC%EC%83%88%EC%9A%B0%EC%97%90%EA%B7%B8%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "7e-133868",
+   "category": "cvs",
+   "brand": "세븐일레븐",
+   "name": "칠성)칠성사이다제로라임500ml",
+   "price": 2500,
+   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
+   "tags": [
+    "1+1"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8800398701389",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "콘감자햄치즈고로케샌드버거",
+   "price": 3600,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800398701389.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EC%BD%98%EA%B0%90%EC%9E%90%ED%96%84%EC%B9%98%EC%A6%88%EA%B3%A0%EB%A1%9C%EC%BC%80%EC%83%8C%EB%93%9C%EB%B2%84%EA%B1%B0",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "7e-133716",
+   "category": "cvs",
+   "brand": "세븐일레븐",
+   "name": "대상)순창(현미)찰고추장500g",
+   "price": 6900,
+   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
+   "tags": [
+    "할인"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8809565383052",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "더빅그릴드치즈버거",
+   "price": 3200,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809565383052.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%8D%94%EB%B9%85%EA%B7%B8%EB%A6%B4%EB%93%9C%EC%B9%98%EC%A6%88%EB%B2%84%EA%B1%B0",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "7e-129655",
+   "category": "cvs",
+   "brand": "세븐일레븐",
+   "name": "빙그레)말차붕어싸만코150ml",
+   "price": 2500,
+   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
+   "tags": [
+    "2+1"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8809877690947",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "골뱅이비빔면",
+   "price": 5300,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809877690947.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EA%B3%A8%EB%B1%85%EC%9D%B4%EB%B9%84%EB%B9%94%EB%A9%B4",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "7e-123326",
+   "category": "cvs",
+   "brand": "세븐일레븐",
+   "name": "롯데)말랑카우딸기79g",
+   "price": 3000,
+   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
+   "tags": [
+    "2+1"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8809909951275",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "올바른오색기본김밥",
+   "price": 3400,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809909951275.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EC%98%AC%EB%B0%94%EB%A5%B8%EC%98%A4%EC%83%89%EA%B8%B0%EB%B3%B8%EA%B9%80%EB%B0%A5",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "7e-122665",
+   "category": "cvs",
+   "brand": "세븐일레븐",
+   "name": "티젠)콤부차망고구아바10T",
+   "price": 8000,
+   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
+   "tags": [
+    "1+1"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8800247190432",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "렌틸콩치킨온샐러드",
+   "price": 5200,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800247190432.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%A0%8C%ED%8B%B8%EC%BD%A9%EC%B9%98%ED%82%A8%EC%98%A8%EC%83%90%EB%9F%AC%EB%93%9C",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "7e-108834",
+   "category": "cvs",
+   "brand": "세븐일레븐",
+   "name": "대상)청정원생강매실맛술410ml",
+   "price": 2300,
+   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
+   "tags": [
+    "할인"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8800323763567",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "박은영_여신고추잡채김밥",
+   "price": 3700,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800323763567.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%B0%95%EC%9D%80%EC%98%81_%EC%97%AC%EC%8B%A0%EA%B3%A0%EC%B6%94%EC%9E%A1%EC%B1%84%EA%B9%80%EB%B0%A5",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "7e-106859",
+   "category": "cvs",
+   "brand": "세븐일레븐",
+   "name": "덴마크)하이요구르트280ml",
+   "price": 1700,
+   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
+   "tags": [
+    "2+1"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8800348946662",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "박은영_여신로제마라샹궈",
+   "price": 6900,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800348946662.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%B0%95%EC%9D%80%EC%98%81_%EC%97%AC%EC%8B%A0%EB%A1%9C%EC%A0%9C%EB%A7%88%EB%9D%BC%EC%83%B9%EA%B6%88",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "7e-105991",
+   "category": "cvs",
+   "brand": "세븐일레븐",
+   "name": "오비)버드와이저제로330ml캔",
+   "price": 2000,
+   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
+   "tags": [
+    "할인"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8800348946433",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "딸기)화이트브레드딸기크림빵90g(냉장)",
+   "price": 2600,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800348946433.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/pl?search=%EB%94%B8%EA%B8%B0%29%ED%99%94%EC%9D%B4%ED%8A%B8%EB%B8%8C%EB%A0%88%EB%93%9C%EB%94%B8%EA%B8%B0%ED%81%AC%EB%A6%BC%EB%B9%B590g%28%EB%83%89%EC%9E%A5%29",
+   "tags": [
+    "차별화상품"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "7e-104686",
+   "category": "cvs",
+   "brand": "세븐일레븐",
+   "name": "삼경)로아커카카오45g",
+   "price": 2400,
+   "sourceUrl": "https://www.7-eleven.co.kr/product/presentList.asp",
+   "tags": [
+    "1+1"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8800398701242",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "더블그릴드치즈버거",
+   "price": 4500,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800398701242.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%8D%94%EB%B8%94%EA%B7%B8%EB%A6%B4%EB%93%9C%EC%B9%98%EC%A6%88%EB%B2%84%EA%B1%B0",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8801068946703",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "더블불고기데리치즈버거",
+   "price": 3400,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801068946703.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%8D%94%EB%B8%94%EB%B6%88%EA%B3%A0%EA%B8%B0%EB%8D%B0%EB%A6%AC%EC%B9%98%EC%A6%88%EB%B2%84%EA%B1%B0",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8809565383069",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "더빅그릴드햄버거",
+   "price": 3000,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809565383069.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%8D%94%EB%B9%85%EA%B7%B8%EB%A6%B4%EB%93%9C%ED%96%84%EB%B2%84%EA%B1%B0",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8800323763529",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "피자돈까스정찬",
+   "price": 5900,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800323763529.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%ED%94%BC%EC%9E%90%EB%8F%88%EA%B9%8C%EC%8A%A4%EC%A0%95%EC%B0%AC",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8801223015626",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "옐로우)스파클링제로슈거레몬캔350ml",
+   "price": 1000,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801223015626.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/pl?search=%EC%98%90%EB%A1%9C%EC%9A%B0%29%EC%8A%A4%ED%8C%8C%ED%81%B4%EB%A7%81%EC%A0%9C%EB%A1%9C%EC%8A%88%EA%B1%B0%EB%A0%88%EB%AA%AC%EC%BA%94350ml",
+   "tags": [
+    "차별화상품"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8800323763543",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "유물사유_금빛묵은지참치마요김밥",
+   "price": 3000,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800323763543.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EC%9C%A0%EB%AC%BC%EC%82%AC%EC%9C%A0_%EA%B8%88%EB%B9%9B%EB%AC%B5%EC%9D%80%EC%A7%80%EC%B0%B8%EC%B9%98%EB%A7%88%EC%9A%94%EA%B9%80%EB%B0%A5",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8801223015633",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "옐로우)스파클링제로슈거자몽캔350ml",
+   "price": 1000,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801223015633.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/pl?search=%EC%98%90%EB%A1%9C%EC%9A%B0%29%EC%8A%A4%ED%8C%8C%ED%81%B4%EB%A7%81%EC%A0%9C%EB%A1%9C%EC%8A%88%EA%B1%B0%EC%9E%90%EB%AA%BD%EC%BA%94350ml",
+   "tags": [
+    "차별화상품"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8800398701228",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "치즈&직화고기품은밥",
+   "price": 2200,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800398701228.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EC%B9%98%EC%A6%88%26%EC%A7%81%ED%99%94%EA%B3%A0%EA%B8%B0%ED%92%88%EC%9D%80%EB%B0%A5",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8809007854287",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "옐로우)IQF닭가슴살500g(냉동)",
+   "price": 5900,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809007854287.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/pl?search=%EC%98%90%EB%A1%9C%EC%9A%B0%29IQF%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4500g%28%EB%83%89%EB%8F%99%29",
+   "tags": [
+    "차별화상품"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8800398701303",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "럭키_커리치킨버거",
+   "price": 4200,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800398701303.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%9F%AD%ED%82%A4_%EC%BB%A4%EB%A6%AC%EC%B9%98%ED%82%A8%EB%B2%84%EA%B1%B0",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8809007854294",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "옐로우)IQF닭안심500g(냉동)",
+   "price": 5900,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809007854294.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/pl?search=%EC%98%90%EB%A1%9C%EC%9A%B0%29IQF%EB%8B%AD%EC%95%88%EC%8B%AC500g%28%EB%83%89%EB%8F%99%29",
+   "tags": [
+    "차별화상품"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8801068946222",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "3단햄치즈딸기샌드위치",
+   "price": 3400,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8801068946222.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=3%EB%8B%A8%ED%96%84%EC%B9%98%EC%A6%88%EB%94%B8%EA%B8%B0%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8809494072430",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "딸기)딸기크림카스테라135g(냉장)",
+   "price": 3500,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809494072430.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/pl?search=%EB%94%B8%EA%B8%B0%29%EB%94%B8%EA%B8%B0%ED%81%AC%EB%A6%BC%EC%B9%B4%EC%8A%A4%ED%85%8C%EB%9D%BC135g%28%EB%83%89%EC%9E%A5%29",
+   "tags": [
+    "차별화상품"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8809330024692",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "럭키)버터치킨커리덮밥",
+   "price": 5900,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809330024692.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EB%9F%AD%ED%82%A4%29%EB%B2%84%ED%84%B0%EC%B9%98%ED%82%A8%EC%BB%A4%EB%A6%AC%EB%8D%AE%EB%B0%A5",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
+   "active": true
+  },
+  {
+   "id": "e24-8809565383083",
+   "category": "cvs",
+   "brand": "이마트24",
+   "name": "오리지널새우버거",
+   "price": 3200,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8809565383083.JPG",
+   "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90%EC%83%88%EC%9A%B0%EB%B2%84%EA%B1%B0",
+   "tags": [
+    "Fresh Food"
+   ],
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
+   "firstSeenAt": "2026-12-17T06:14:59+09:00",
+   "releasedAt": "2026-12-17",
+   "releasedAtIsFirstSeen": true,
    "active": true
   },
   {
@@ -770,7 +806,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "releasedAt": "2026-12-17",
    "releasedAtIsFirstSeen": true,
@@ -788,7 +824,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "releasedAt": "2026-12-17",
    "releasedAtIsFirstSeen": true,
@@ -806,7 +842,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "releasedAt": "2026-12-17",
    "releasedAtIsFirstSeen": true,
@@ -824,7 +860,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "releasedAt": "2026-12-17",
    "releasedAtIsFirstSeen": true,
@@ -842,7 +878,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "releasedAt": "2026-12-17",
    "releasedAtIsFirstSeen": true,
@@ -860,7 +896,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "releasedAt": "2026-12-17",
    "releasedAtIsFirstSeen": true,
@@ -878,7 +914,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "releasedAt": "2026-12-17",
    "releasedAtIsFirstSeen": true,
@@ -896,7 +932,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "releasedAt": "2026-12-17",
    "releasedAtIsFirstSeen": true,
@@ -914,7 +950,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "releasedAt": "2026-12-17",
    "releasedAtIsFirstSeen": true,
@@ -932,7 +968,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "releasedAt": "2026-12-17",
    "releasedAtIsFirstSeen": true,
@@ -950,7 +986,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "releasedAt": "2026-12-17",
    "releasedAtIsFirstSeen": true,
@@ -968,7 +1004,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "releasedAt": "2026-12-17",
    "releasedAtIsFirstSeen": true,
@@ -986,7 +1022,7 @@
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "releasedAt": "2026-12-17",
    "releasedAtIsFirstSeen": true,
@@ -1011,7 +1047,7 @@
    "imageUrl": "https://www.bgfretail.com/assets/upload/image/editor/202611020820461481511799.jpg",
    "imageCredit": "이미지 출처: CU 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -1035,7 +1071,7 @@
    "imageUrl": "https://hmmmmmm1458.github.io/today-shinsang-data/data-images/doredore-mochi-seongsu.jpg",
    "imageCredit": "이미지 출처: 도레도레 공식 인스타그램",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "active": true
   },
@@ -1059,7 +1095,7 @@
    "imageUrl": "https://hmmmmmm1458.github.io/today-shinsang-data/data-images/ongredients-ddalgi-house.jpg",
    "imageCredit": "이미지 출처: 온그리디언츠 공식 인스타그램",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "active": true
   },
@@ -1080,7 +1116,7 @@
    "summaryByAI": true,
    "fromDigest": "pickle-2026-11-12",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -1118,7 +1154,7 @@
    "summaryByAI": true,
    "fromDigest": "pickle-2026-11-12",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -1143,7 +1179,7 @@
    "summaryByAI": true,
    "fromDigest": "pickle-2026-11-12",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -1202,7 +1238,7 @@
    "imageUrl": "https://pbs.twimg.com/media/HW5ynnPbEAATExq.jpg?name=large",
    "imageCredit": "이미지 출처: 대원미디어 팝업 공식 X",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "active": true
   },
@@ -1226,7 +1262,7 @@
    "imageUrl": "https://cdn.popcondplay.com/ip_news/20261109085633_6af10c31ca156.jpg",
    "imageCredit": "이미지 출처: 팝콘D플레이 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -3027,14 +3063,14 @@
    "active": true
   },
   {
-   "id": "e24-8800348946006",
+   "id": "e24-8800348946334",
    "category": "cvs",
    "brand": "이마트24",
-   "name": "QWER)햄토치샌드위치",
-   "price": 4200,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800348946006.JPG",
+   "name": "QWER)프레쉬에그샌드위치",
+   "price": 3400,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800348946334.JPG",
    "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=QWER%29%ED%96%84%ED%86%A0%EC%B9%98%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=QWER%29%ED%94%84%EB%A0%88%EC%89%AC%EC%97%90%EA%B7%B8%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98",
    "tags": [
     "Fresh Food"
    ],
@@ -3042,7 +3078,7 @@
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
-   "active": true
+   "active": false
   },
   {
    "id": "cu-28704",
@@ -3063,14 +3099,14 @@
    "active": true
   },
   {
-   "id": "e24-8800398701198",
+   "id": "e24-8800398701181",
    "category": "cvs",
    "brand": "이마트24",
-   "name": "고추장제육볶음면",
-   "price": 5200,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800398701198.JPG",
+   "name": "하와이안콤비네이션파스타",
+   "price": 4900,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800398701181.JPG",
    "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EA%B3%A0%EC%B6%94%EC%9E%A5%EC%A0%9C%EC%9C%A1%EB%B3%B6%EC%9D%8C%EB%A9%B4",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%ED%95%98%EC%99%80%EC%9D%B4%EC%95%88%EC%BD%A4%EB%B9%84%EB%84%A4%EC%9D%B4%EC%85%98%ED%8C%8C%EC%8A%A4%ED%83%80",
    "tags": [
     "Fresh Food"
    ],
@@ -3078,7 +3114,7 @@
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
-   "active": true
+   "active": false
   },
   {
    "id": "cu-28703",
@@ -3099,18 +3135,18 @@
    "active": true
   },
   {
-   "id": "e24-8800348946013",
+   "id": "e24-8800348946006",
    "category": "cvs",
    "brand": "이마트24",
-   "name": "QWER)더블햄토마토샌드위치",
-   "price": 3000,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800348946013.JPG",
+   "name": "QWER)햄토치샌드위치",
+   "price": 4200,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800348946006.JPG",
    "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=QWER%29%EB%8D%94%EB%B8%94%ED%96%84%ED%86%A0%EB%A7%88%ED%86%A0%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=QWER%29%ED%96%84%ED%86%A0%EC%B9%98%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98",
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -3135,18 +3171,18 @@
    "active": true
   },
   {
-   "id": "e24-8800348946020",
+   "id": "e24-8800398701198",
    "category": "cvs",
    "brand": "이마트24",
-   "name": "QWER)콘치즈샌드위치",
-   "price": 3200,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800348946020.JPG",
+   "name": "고추장제육볶음면",
+   "price": 5200,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800398701198.JPG",
    "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=QWER%29%EC%BD%98%EC%B9%98%EC%A6%88%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%EA%B3%A0%EC%B6%94%EC%9E%A5%EC%A0%9C%EC%9C%A1%EB%B3%B6%EC%9D%8C%EB%A9%B4",
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -3171,18 +3207,18 @@
    "active": true
   },
   {
-   "id": "e24-8800348946334",
+   "id": "e24-8800348946013",
    "category": "cvs",
    "brand": "이마트24",
-   "name": "QWER)프레쉬에그샌드위치",
-   "price": 3400,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800348946334.JPG",
+   "name": "QWER)더블햄토마토샌드위치",
+   "price": 3000,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800348946013.JPG",
    "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=QWER%29%ED%94%84%EB%A0%88%EC%89%AC%EC%97%90%EA%B7%B8%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=QWER%29%EB%8D%94%EB%B8%94%ED%96%84%ED%86%A0%EB%A7%88%ED%86%A0%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98",
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -3207,18 +3243,18 @@
    "active": true
   },
   {
-   "id": "e24-8800398701181",
+   "id": "e24-8800348946020",
    "category": "cvs",
    "brand": "이마트24",
-   "name": "하와이안콤비네이션파스타",
-   "price": 4900,
-   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800398701181.JPG",
+   "name": "QWER)콘치즈샌드위치",
+   "price": 3200,
+   "imageUrl": "https://msave.emart24.co.kr/cmsbo/upload/nHq/plu_image/500x500/8800348946020.JPG",
    "imageCredit": "이미지 출처: 이마트24 공식 홈페이지",
-   "sourceUrl": "https://emart24.co.kr/goods/ff?search=%ED%95%98%EC%99%80%EC%9D%B4%EC%95%88%EC%BD%A4%EB%B9%84%EB%84%A4%EC%9D%B4%EC%85%98%ED%8C%8C%EC%8A%A4%ED%83%80",
+   "sourceUrl": "https://emart24.co.kr/goods/ff?search=QWER%29%EC%BD%98%EC%B9%98%EC%A6%88%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98",
    "tags": [
     "Fresh Food"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "releasedAt": "2026-11-12",
    "releasedAtIsFirstSeen": true,
@@ -4580,7 +4616,7 @@
    "sourceUrl": "https://www.etnews.com/20261110000071",
    "summaryByAI": true,
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -4605,7 +4641,7 @@
    "imageUrl": "https://www.tlj.co.kr/data/product/2026-11-10_event(1).jpg",
    "imageCredit": "이미지 출처: 뚜레쥬르 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -4626,7 +4662,7 @@
    "imageUrl": "https://www.puradakchicken.com/upload/menu/%5B400_X_400%5D_%ED%99%8D%EA%B3%A0%EC%B6%94%EB%A7%88%EC%9A%94_%EC%BF%BC%ED%84%B0%EB%A0%88%EA%B7%B8.png",
    "imageCredit": "이미지 출처: 푸라닭 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -4650,7 +4686,7 @@
    "imageUrl": "https://www.kfckorea.com/nas/event/2026/11/04/SRTzLnqmgoHg.jpg",
    "imageCredit": "이미지 출처: KFC 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -4672,7 +4708,7 @@
    "imageUrl": "https://mmthcoffee.com/files/menu/c15d6bc04026da49a42119133deece39.png",
    "imageCredit": "이미지 출처: 매머드커피 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "active": true
   },
@@ -4693,7 +4729,7 @@
    "summaryByAI": true,
    "fromDigest": "pickle-2026-11-12",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -4718,7 +4754,7 @@
    "summaryByAI": true,
    "fromDigest": "pickle-2026-11-12",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -4738,7 +4774,7 @@
    "summaryByAI": true,
    "fromDigest": "pickle-2026-11-12",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -4760,7 +4796,7 @@
    "sourceUrl": "https://www.mt.co.kr/living/2026/11/10/2026111013393536758",
    "summaryByAI": true,
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -4781,7 +4817,7 @@
    "imageUrl": "https://spge-brg.s3.ap-northeast-2.amazonaws.com/homepage/menu/749/20261110092120_78127513-eecb-4dc3-80d0-4edef648d973.png",
    "imageCredit": "이미지 출처: 또봉이통닭 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "active": true
   },
@@ -4803,7 +4839,7 @@
    "imageUrl": "https://hpsimg.gsretail.com/medias/sys_master/images/images/hc3/h69/9164143296542.jpg",
    "imageCredit": "이미지 출처: GS25 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -4823,7 +4859,7 @@
    "imageUrl": "https://home-img.bhc.co.kr/bhc/product/20261021_132257_d08db35a.png",
    "imageCredit": "이미지 출처: bhc 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "active": true
   },
@@ -4846,7 +4882,7 @@
    "imageUrl": "https://www.baskinrobbins.co.kr/upload/product/main/36829cfd7fc6112c94d9a92ea2ed4543.png",
    "imageCredit": "이미지 출처: 배스킨라빈스 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "active": true
   },
@@ -4869,7 +4905,7 @@
    "imageUrl": "https://paikdabang.com/wp-content/uploads/2026/11/%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98-%EB%94%A5%ED%81%AC%EB%A6%BC%EB%9D%BC%EB%96%BC-HOT-450x588.png",
    "imageCredit": "이미지 출처: 빽다방 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -4888,7 +4924,7 @@
    "sourceUrl": "https://www.fnnews.com/news/202611051444018044",
    "summaryByAI": true,
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -4911,7 +4947,7 @@
    "imageUrl": "https://hpsimg.gsretail.com/medias/sys_master/images/images/h09/he7/9162313367582.jpg",
    "imageCredit": "이미지 출처: GS25 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -4934,7 +4970,7 @@
    "imageUrl": "https://mob-prd.burgerking.co.kr/images/menu/web/main/2026/10/29/b0cfe423-69ab-4463-8e19-b85d7b27ed5f.png",
    "imageCredit": "이미지 출처: 버거킹 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -4957,7 +4993,7 @@
    "imageUrl": "https://d2afncas1tel3t.cloudfront.net/wp-content/uploads/2026/10/%EB%A1%B1%EB%A1%B1%EC%B4%88%EC%BD%94%EC%AB%80%EB%93%9D%EC%B8%84%EB%9F%AC%EC%8A%A41.png",
    "imageCredit": "이미지 출처: 파리바게뜨 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -4977,7 +5013,7 @@
    "imageUrl": "https://www.dunkindonuts.co.kr/storage/product/mainimgfile/oDrEu6rgYoG2OkaR43V4VFmJ59i4qnA3huoc9v97.png",
    "imageCredit": "이미지 출처: 던킨 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "active": true
   },
@@ -4998,7 +5034,7 @@
    "imageUrl": "https://www.smdnewsroom.co.kr/wp-content/uploads/2026/11/%EC%9D%B4%EB%AF%B8%EC%A7%80-1-%ED%8C%8C%EB%A6%AC%EB%B0%94%EA%B2%8C%EB%9C%A8-%EC%A3%BC%EB%AC%B8-%EC%A6%89%EC%8B%9C-%EC%98%A4%EB%B8%90%EC%97%90-%EA%B5%BD%EB%8A%94-%E2%80%98%ED%8C%8C%EB%B0%94-%EA%B7%B8%EB%A6%B4%E2%80%99-%EB%A1%A0%EC%B9%AD.jpg",
    "imageCredit": "이미지 출처: SPC 공식 뉴스룸",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "active": true
   },
@@ -5020,7 +5056,7 @@
    "imageUrl": "https://www.pascucci.co.kr/upload/product/1028_X-MAS-%EB%A9%94%EB%A6%AC-%EA%B3%A8%EB%93%A0-%EB%B1%85%EC%87%BC_V1_164038.png",
    "imageCredit": "이미지 출처: 파스쿠찌 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "active": true
   },
@@ -5043,7 +5079,7 @@
    "imageUrl": "https://www.baskinrobbins.co.kr/upload/product/main/809dc44b38892cc9ea8c07202f3045f9.png",
    "imageCredit": "이미지 출처: 배스킨라빈스 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "active": true
   },
@@ -5064,7 +5100,7 @@
    "imageUrl": "https://www.mcdonalds.co.kr/upload/2026/10/Corp_PC_VIEW_772x530_%EA%B2%8C%EC%82%B4%ED%81%AC%EB%A6%BC%ED%81%AC%EB%A1%9C%EC%BC%93%EB%A8%B8%ED%95%80_EVB.png",
    "imageCredit": "이미지 출처: 맥도날드 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-12-17T06:14:59+09:00",
    "active": true
   },
@@ -5086,7 +5122,7 @@
    "imageUrl": "https://img.mega-mgccoffee.com/megahp/manager/upload/menu/20261021185621_1792576581002_NyaJL6AVnt.png",
    "imageCredit": "이미지 출처: 메가MGC커피 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -5107,7 +5143,7 @@
    "imageUrl": "https://home-img.bhc.co.kr/bhc/product/20261021_132850_b9890d9b.png",
    "imageCredit": "이미지 출처: bhc 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -5128,7 +5164,7 @@
    "imageUrl": "https://www.kyochon.com/uploadFiles/TB_ITEM/list_Honey%20Wing%20Combo.png",
    "imageCredit": "이미지 출처: 교촌치킨 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -5151,7 +5187,7 @@
    "imageUrl": "https://www.mcdonalds.co.kr/upload/2026/10/Corp_PC_VIEW_772x530_%EB%B9%85%EC%95%84%EC%B9%98_EVM.png",
    "imageCredit": "이미지 출처: 맥도날드 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -5173,7 +5209,7 @@
    "imageUrl": "https://composecoffee.com/files/attach/images/272857/164/344/fcfc469ce1ba6e7450ab3e7dae4d2e3e.jpg",
    "imageCredit": "이미지 출처: 컴포즈커피 공식 홈페이지",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -5198,7 +5234,7 @@
    "sourceUrl": "https://www.khgames.co.kr/news/articleView.html?idxno=309400",
    "summaryByAI": true,
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -5218,7 +5254,7 @@
    "summaryByAI": true,
    "fromDigest": "pickle-2026-11-12",
    "manual": true,
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T18:04:11+09:00",
    "active": true
   },
@@ -5234,7 +5270,7 @@
    "tags": [
     "요거트"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -5251,7 +5287,7 @@
     "초콜릿",
     "247kcal"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -5268,7 +5304,7 @@
     "초콜릿",
     "1240kcal"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -5285,7 +5321,7 @@
     "쿠키",
     "474kcal"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -5302,7 +5338,7 @@
     "쿠키",
     "1440kcal"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -5319,7 +5355,7 @@
     "마카롱",
     "730kcal"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -5336,7 +5372,7 @@
     "쿠키",
     "194kcal"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -5353,7 +5389,7 @@
     "아이스 티",
     "145kcal"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -5370,7 +5406,7 @@
     "티 라떼",
     "310kcal"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -5387,7 +5423,7 @@
     "티 라떼",
     "235kcal"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -5404,7 +5440,7 @@
     "베이글",
     "293kcal"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -5421,7 +5457,7 @@
     "조각케이크",
     "495kcal"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -5438,7 +5474,7 @@
     "샌드위치",
     "425kcal"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   },
@@ -5455,7 +5491,7 @@
     "마카롱",
     "180kcal"
    ],
-   "fetchedAt": "2026-12-21T18:07:58+09:00",
+   "fetchedAt": "2026-12-22T06:14:15+09:00",
    "firstSeenAt": "2026-11-12T12:03:24+09:00",
    "active": true
   }
